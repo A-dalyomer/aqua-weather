@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqua Weather Support</title>
+<meta name="description" content="Help and contact for the Aqua Weather app.">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://a-dalyomer.github.io/aqua-weather/">
+<style>
+  :root {
+    --bg: #F6F7FC; --card: #FFFFFF; --text: #15162E; --muted: #5C5F7E;
+    --line: #E1E3F0; --link: #363795;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0A0A2E; --card: #16163A; --text: #F1F2FA; --muted: #A5A8C6;
+      --line: #26264F; --link: #9FB4FF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: anywhere;
+  }
+  header { background: #363795; color: #fff; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+  header .wrap { display: flex; align-items: center; gap: 14px; padding-top: 22px; padding-bottom: 22px; }
+  header img { width: 52px; height: 52px; border-radius: 12px; box-shadow: 0 0 0 2px rgba(255,255,255,.55); }
+  header .name { font-weight: 800; font-size: 20px; letter-spacing: -0.01em; }
+  header .tag { opacity: .85; font-size: 14px; }
+  header nav { margin-inline-start: auto; font-size: 14px; }
+  header nav a { color: #fff; }
+  main .wrap { padding-top: 28px; padding-bottom: 48px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 19px; margin: 32px 0 6px; }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
+  a { color: var(--link); }
+  ul { padding-inline-start: 22px; }
+  details {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 12px 16px; margin: 10px 0;
+  }
+  summary { cursor: pointer; font-weight: 600; }
+  details p:last-child { margin-bottom: 4px; }
+  footer { color: var(--muted); font-size: 13px; padding: 24px 0 40px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="icon.png" alt="" width="52" height="52">
+    <div><div class="name">Aqua Weather</div><div class="tag">Weather for your location or any city</div></div>
+    <nav><a href="privacy.html">Privacy policy</a></nav>
+  </div>
+</header>
+<main><div class="wrap">
+<h1>Support</h1>
+<p>Aqua Weather shows the current weather, the next 48 hours in 3-hour steps and the days ahead, for your location or any city.</p>
+<h2>Contact</h2>
+<p>Questions, bugs or ideas: <strong><a href="mailto:ahmaddalyomer@gmail.com">ahmaddalyomer@gmail.com</a></strong>. Please include your phone model and what you were doing when the problem happened.</p>
+<h2>Common questions</h2>
+<details><summary>Why does the app ask for my location?</summary><p>To show the weather where you are. It is optional: choose “Don't allow” and search for a city instead. You can change this later in your device settings.</p></details>
+<details><summary>How do I change the city?</summary><p>Tap the search icon on the main screen and type a city. Tap “Use current location” to go back to where you are.</p></details>
+<details><summary>Why does the forecast not change when I refresh?</summary><p>A forecast is reused for up to two hours after it loads. The time it was last updated is at the bottom of the screen.</p></details>
+<details><summary>Does it work without a connection?</summary><p>The last forecast stays on your device, so you can still open it. New forecasts and city search need a connection.</p></details>
+<details><summary>How do I change the language?</summary><p>Open Help, then Language. The app is available in English, Arabic and French.</p></details>
+<details><summary>How do I change my ad choices?</summary><p>Where consent is required, open Help, then Privacy options. The <a href="privacy.html">privacy policy</a> explains the other controls.</p></details>
+<details><summary>How do I delete my data?</summary><p>Uninstall the app or clear its data in your device settings. The app has no account, and we hold no information collected through it.</p></details>
+<p>Weather data provided by <a href="https://openweathermap.org">OpenWeather</a>.</p>
+</div></main>
+<footer><div class="wrap">© 2026 Hangstein Lab</div></footer>
+</body>
+</html>
